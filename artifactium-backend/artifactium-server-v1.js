@@ -1,7 +1,8 @@
 // Artifactium backend v1: specimen records, contributions and photos.
 // Postgres holds records and photos. Redis caches the catalog list.
 // Photos move to Cloudflare R2 automatically when the R2 variables are set.
-import express from 'express';
+import express from 'express'
+import helmet from 'helmet';;
 import pg from 'pg';
 import { createClient } from 'redis';
 import { S3Client, PutObjectCommand, GetObjectCommand } from '@aws-sdk/client-s3';
@@ -161,6 +162,7 @@ async function dropCache() { if (redis) { try { await redis.del(LIST_KEY); } cat
 
 let READY = false;
 const app = express();
+app.use(helmet({ contentSecurityPolicy: false, crossOriginEmbedderPolicy: false, crossOriginOpenerPolicy: false, crossOriginResourcePolicy: { policy: 'cross-origin' }, xFrameOptions: false }));
 app.disable('x-powered-by');
 app.get('/', (req, res) => res.json({ name: 'artifactium-backend', ready: READY, photos: R2 ? 'r2' : 'postgres', auth: AUTH_ON }));
 app.use(express.json({ limit: '15mb' }));
