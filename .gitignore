@@ -1,2 +1,3 @@
 artifactium-supabase/artifactium-supabase-v1.env
 .vercel
+__pycache__/

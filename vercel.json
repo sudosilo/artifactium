@@ -6,7 +6,7 @@
     },
     {
       "source": "/",
-      "destination": "/artifactium-v6.html"
+      "destination": "/artifactium-v7.html"
     }
   ],
   "headers": [
@@ -20,7 +20,16 @@
       ]
     },
     {
-      "source": "/(artifactium-v6|artifactium-archive-v6).html",
+      "source": "/(artifactium-v7|artifactium-archive-v7|artifactium-v6|artifactium-archive-v6).html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/artifactium-models-v7.js",
       "headers": [
         {
           "key": "Cache-Control",

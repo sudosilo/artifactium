@@ -1,0 +1,254 @@
+[
+ {
+  "id": "art_zipper",
+  "label": "Zipper slider on its chain",
+  "cat": "Closures",
+  "kind": "zipper-slider",
+  "name": "Zipper",
+  "about": "A metal zipper: the slider wedge parts the teeth going one way and presses them together going the other.",
+  "size": [
+   65.0,
+   8.9,
+   28.2
+  ],
+  "parts": 7
+ },
+ {
+  "id": "art_snap",
+  "label": "Snap fastener",
+  "cat": "Closures",
+  "kind": "snap",
+  "name": "Snap fastener",
+  "about": "Four parts through two layers of cloth. The stud pops past a ring spring in the socket.",
+  "size": [
+   26.0,
+   11.2,
+   22.0
+  ],
+  "parts": 7
+ },
+ {
+  "id": "art_turnlock",
+  "label": "Turn lock clasp",
+  "cat": "Closures",
+  "kind": "turnlock",
+  "name": "Turn lock clasp",
+  "about": "The twist lock off a purse flap. Turn the oval crossways and the flap cannot lift past it.",
+  "size": [
+   52.0,
+   14.5,
+   36.0
+  ],
+  "parts": 7
+ },
+ {
+  "id": "art_buckle",
+  "label": "Roller buckle",
+  "cat": "Closures",
+  "kind": "buckle",
+  "name": "Roller buckle",
+  "about": "A belt or strap buckle. The prong hooks around the back bar and rests on a roller so leather slides instead of wearing.",
+  "size": [
+   83.29,
+   12.0,
+   48.0
+  ],
+  "parts": 5
+ },
+ {
+  "id": "art_sidebuckle",
+  "label": "Side release buckle",
+  "cat": "Closures",
+  "kind": "buckle",
+  "name": "Side release buckle",
+  "about": "The plastic buckle on backpacks and luggage. Squeeze the two arms and they clear the windows.",
+  "size": [
+   113.0,
+   10.0,
+   32.15
+  ],
+  "parts": 4
+ },
+ {
+  "id": "art_toggle",
+  "label": "Duffle coat toggle",
+  "cat": "Closures",
+  "kind": "toggle",
+  "name": "Coat toggle",
+  "about": "A turned wood toggle and its cord, off a duffle coat.",
+  "size": [
+   50.0,
+   12.49,
+   67.4
+  ],
+  "parts": 3
+ },
+ {
+  "id": "art_swivel",
+  "label": "Swivel snap hook",
+  "cat": "Closures",
+  "kind": "swivel-hook",
+  "name": "Swivel snap hook",
+  "about": "The clip on the end of a purse or luggage strap. The gate springs shut and the ring turns freely.",
+  "size": [
+   24.0,
+   50.91,
+   9.19
+  ],
+  "parts": 5
+ },
+ {
+  "id": "art_screwset",
+  "label": "Machine screw, washers and nut",
+  "cat": "Fasteners",
+  "kind": "machine-screw",
+  "name": "Machine screw set",
+  "about": "An M5 pan head screw clamping two plates, with a flat washer, split lock washer and hex nut.",
+  "size": [
+   26.0,
+   25.1,
+   20.0
+  ],
+  "parts": 6
+ },
+ {
+  "id": "art_rivet",
+  "label": "Jeans rivet",
+  "cat": "Fasteners",
+  "kind": "rivet",
+  "name": "Garment rivet",
+  "about": "The copper rivet at a jeans pocket corner. The burr nail goes through the denim and mushrooms inside the cap.",
+  "size": [
+   24.0,
+   6.05,
+   20.0
+  ],
+  "parts": 4
+ },
+ {
+  "id": "art_grommet",
+  "label": "Two piece grommet",
+  "cat": "Fasteners",
+  "kind": "grommet",
+  "name": "Grommet",
+  "about": "A tarp eyelet. The barrel of one half is rolled down over the toothed washer of the other.",
+  "size": [
+   34.0,
+   4.15,
+   30.0
+  ],
+  "parts": 3
+ },
+ {
+  "id": "art_cotter",
+  "label": "Cotter pin and clevis pin",
+  "cat": "Fasteners",
+  "kind": "cotter",
+  "name": "Cotter pin",
+  "about": "A split pin through a drilled clevis pin. Bend the legs and nothing slides out.",
+  "size": [
+   46.0,
+   36.01,
+   20.44
+  ],
+  "parts": 5
+ },
+ {
+  "id": "art_spring",
+  "label": "Compression spring",
+  "cat": "Springs",
+  "kind": "compression",
+  "name": "Compression spring",
+  "about": "A coil spring with closed ends, sitting on a guide pin between two seats.",
+  "size": [
+   14.98,
+   43.6,
+   14.99
+  ],
+  "parts": 3
+ },
+ {
+  "id": "art_charm",
+  "label": "Stamped star charm",
+  "cat": "Trim and trinkets",
+  "kind": "charm",
+  "name": "Star charm",
+  "about": "A stamped pendant with a jump ring, the kind that falls off purses, zipper pulls and bracelets.",
+  "size": [
+   19.28,
+   7.89,
+   55.91
+  ],
+  "parts": 3
+ },
+ {
+  "id": "art_flatbar",
+  "label": "Flat bar with two holes",
+  "cat": "Unsorted mysteries",
+  "kind": "flat-two-hole",
+  "name": "Flat bar",
+  "about": "Nobody has settled what this one is. A strap, a brace or a hanger. The rivet shows one guess at how it was mounted.",
+  "size": [
+   46.0,
+   7.2,
+   8.0
+  ],
+  "parts": 2
+ },
+ {
+  "id": "art_gear",
+  "label": "Clock wheel and pinion",
+  "cat": "Mechanisms",
+  "kind": "gear",
+  "name": "Clock gear train",
+  "about": "A slice of a clock movement: a big wheel drives a small pinion, so the second wheel turns five times faster.",
+  "size": [
+   58.01,
+   14.23,
+   46.41
+  ],
+  "parts": 8
+ },
+ {
+  "id": "art_key",
+  "label": "House key in its lock",
+  "cat": "Mechanisms",
+  "kind": "key-blank",
+  "name": "Key and pin lock",
+  "about": "A pin tumbler lock cut open. Each cut on the key lifts its pin to the exact height that frees the plug. Slice it to watch.",
+  "size": [
+   59.0,
+   28.69,
+   17.2
+  ],
+  "parts": 19
+ },
+ {
+  "id": "art_hinge",
+  "label": "Butt hinge",
+  "cat": "Mechanisms",
+  "kind": "hinge",
+  "name": "Box hinge",
+  "about": "Two leaves with interlocking knuckles on one pin, screwed to a lid and a box.",
+  "size": [
+   48.0,
+   10.47,
+   37.8
+  ],
+  "parts": 7
+ },
+ {
+  "id": "art_pen",
+  "label": "Click ballpoint pen",
+  "cat": "Mechanisms",
+  "kind": "pen-tip",
+  "name": "Ballpoint pen",
+  "about": "Everything inside a click pen, down to the carbide ball. Slice it and press run to watch the click.",
+  "size": [
+   137.8,
+   13.76,
+   11.19
+  ],
+  "parts": 13
+ }
+]
